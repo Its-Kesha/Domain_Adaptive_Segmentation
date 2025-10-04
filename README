@@ -1,0 +1,17 @@
+# Domain-Adaptive Image Segmentation — Prototype
+
+This repository is a polished, research-friendly prototype demonstrating:
+- synthetic dataset creation for segmentation,
+- a U-Net semantic segmentation training pipeline,
+- a Mask R-CNN wrapper for instance segmentation (optional),
+- a small contrastive pretraining scaffold and a pseudo-label domain adaptation loop,
+- evaluation scripts (Dice, IoU) and visualization utilities.
+
+**Purpose:** a research-quality demonstration for outreach to faculty and to build a portfolio for PhD applications (Fall 2026).
+
+## Quick start (CLI)
+1. Create and activate virtualenv:
+   ```bash
+   python -m venv venv
+   source venv/bin/activate           # Windows: venv\\Scripts\\activate
+   pip install -r requirements.txt
